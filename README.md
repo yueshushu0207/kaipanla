@@ -66,6 +66,14 @@
 pip install requests pandas urllib3
 ```
 
+然后运行  kaipanla_api.py 服务即可
+
+```bash
+python kaipanla_api.py
+```
+
+
+
 ### 基本使用
 
 ```python
@@ -301,10 +309,9 @@ python tests/test_verify_fields.py
 - 初始版本
 - 基础市场数据获取功能
 
-## 许可证
 
-MIT License
+如果喜欢的话，欢迎关注公众号:
 
-## 贡献
+金亥跃江聊量化
 
-欢迎提交Issue和Pull Request！
+![输入图片说明](imagesimage.png)
